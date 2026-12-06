@@ -1,0 +1,19 @@
+# Віртуальні середовища та системний кеш Python / Jupyter
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Згенеровані та завантажені зображення (відтворюються кодом за SEED і CSV)
+data/*.png
+data/*.jpg
+data_sroie/*.png
+data_sroie/*.jpg
+
+# Тимчасові файли
+.DS_Store
+Thumbs.db
+*.tmp
