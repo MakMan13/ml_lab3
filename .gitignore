@@ -12,6 +12,7 @@ data/*.png
 data/*.jpg
 data_sroie/*.png
 data_sroie/*.jpg
+plots/
 
 # Тимчасові файли
 .DS_Store
